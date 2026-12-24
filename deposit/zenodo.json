@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "title": "Decision-preserving pruning for readout-aware qubit mapping: reproducibility artifact",
+    "upload_type": "software",
+    "description": "Code, frozen inputs, calibration profiles, mapping choices, simulation and timing records, figures and rendering QA for the manuscript Decision-preserving pruning for readout-aware qubit mapping. No quantum processor was accessed.",
+    "creators": [
+      {
+        "name": "Ge, Qiannan",
+        "affiliation": "Beijing Jiaotong University"
+      }
+    ],
+    "keywords": [
+      "qubit mapping",
+      "quantum compilation",
+      "readout error",
+      "Pauli propagation",
+      "decision-preserving pruning"
+    ],
+    "license": "cc-by-4.0",
+    "version": "1.0.0",
+    "publication_date": "2026-12-24",
+    "language": "eng",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/Conan-Ge/decision-preserving-readout-pruning",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Original code is MIT-licensed; original data and documentation are CC BY 4.0. Third-party components retain their original licenses."
+  }
+}

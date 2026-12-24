@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and archived artifact."
+type: software
+title: "Decision-preserving pruning for readout-aware qubit mapping: reproducibility artifact"
+version: 1.0.0
+date-released: 2026-12-24
+authors:
+  - family-names: "Ge"
+    given-names: "Qiannan"
+    affiliation: "Beijing Jiaotong University"
+    email: "25125256@bjtu.edu.cn"
+repository-code: "https://github.com/Conan-Ge/decision-preserving-readout-pruning"
+url: "https://github.com/Conan-Ge/decision-preserving-readout-pruning"
+license: MIT
+keywords:
+  - qubit mapping
+  - quantum compilation
+  - readout error
+  - Pauli propagation
+  - decision-preserving pruning
